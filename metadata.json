@@ -1,0 +1,6 @@
+{
+  "name": "Cadence",
+  "description": "Stream independent music and live public radio legally using Audius and Radio Browser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
